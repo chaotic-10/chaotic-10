@@ -2,133 +2,95 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=260&section=header&text=Shreyaskar%20Srivastava&fontSize=46&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=%E2%9A%A1%20full-stack%20%C3%97%20GenAI%20engineer%20%E2%9A%A1&descAlignY=60&descSize=18" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Shreyaskar%20Srivastava&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-stack%20%C3%97%20GenAI%20Engineer%20%C2%B7%20Bengaluru&descAlignY=58&descSize=16" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2800&pause=700&color=F107A3&center=true&vCenter=true&random=false&width=700&height=40&lines=%3E+building+RAG+apps+%26+AI+agents+on+Azure+%F0%9F%A4%96;%3E+real-time+chaos+with+Socket.io+%F0%9F%8E%B5;%3E+Kick+Start+AIR+8487+%7C+CodeChef+3%E2%98%85+%F0%9F%8F%86;%3E+turning+coffee+into+commits+%E2%98%95;%3E+guitar+solo+while+the+build+runs+%F0%9F%8E%B8" alt="typing" />
+<a href="https://liveportfolioo.netlify.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&height=30&lines=Building+RAG+applications+and+AI+agents+on+Azure;Real-time+systems+with+Node.js+and+Socket.io;ASP.NET+%7C+Angular+%7C+React+%7C+Python" alt="intro" />
+</a>
 
-<br/><br/>
+<br/>
 
-![Visitors](https://komarev.com/ghpvc/?username=chaotic-10&label=VISITORS&color=f107a3&style=for-the-badge)
-![Azure AI](https://img.shields.io/badge/AI--103-810%2F1000-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Kick Start](https://img.shields.io/badge/Kick%20Start-AIR%208487-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![CodeChef](https://img.shields.io/badge/CodeChef-3%E2%98%85-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
+![Azure AI](https://img.shields.io/badge/Azure%20AI--103-810%2F1000-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kick Start](https://img.shields.io/badge/Kick%20Start%202021-AIR%208487-4285F4?style=flat-square&logo=google&logoColor=white)
+![CodeChef](https://img.shields.io/badge/CodeChef-3%E2%98%85%20(1601)-5B4638?style=flat-square&logo=codechef&logoColor=white)
+![LeetCode](https://img.shields.io/badge/LeetCode-350%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=black)
+![Visitors](https://komarev.com/ghpvc/?username=chaotic-10&label=Visitors&color=2c5364&style=flat-square)
 
 </div>
 
----
+<br/>
+
+## About
+
+Digital Specialist Engineer at Infosys, working across ASP.NET and Angular in my day job and building GenAI applications on Azure on the side. Certified Azure AI Apps and Agents Developer (AI-103).
+
+- **Currently building:** a PDF question-answering app using retrieval-augmented generation
+- **Currently learning:** RAG evaluation, agentic AI, Model Context Protocol
+- **Ask me about:** full-stack development, Azure AI, real-time apps, data structures and algorithms
+- **Off the clock:** guitar 🎸
+
+## Projects
+
+| Project | Description | Stack | Links |
+|---|---|---|---|
+| **PartyQueue** | Real-time collaborative music queue with vote-based ranking, majority skip and host controls | React, Node.js, Express, Socket.io, SQLite | [Live](https://party-queue-one.vercel.app/) · [Code](https://github.com/chaotic-10/PartyQueue) |
+| **Stock Momentum Scanner** | Screens 500 NSE-listed stocks and ranks them on a 0–100 momentum score | Python, Pandas, NumPy, SQLite, React | [Code](https://github.com/chaotic-10?tab=repositories) |
+| **Knowledge Assistant** *(in progress)* | Ask questions over your PDFs and get answers grounded in the documents | Python, Azure AI Foundry, Azure AI Search | Coming soon |
+
+More at [liveportfolioo.netlify.app](https://liveportfolioo.netlify.app/).
+
+## Tech stack
 
 <div align="center">
 
-## 🌀 my contributions, in 3D
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
-  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-night-rainbow.svg" />
-</picture>
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+<br/>
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 </div>
 
----
+## Competitive programming
 
-## 👾 `whoami`
+| Platform | Result |
+|---|---|
+| Google Kick Start 2021, Round C | AIR 8487 (top ~15% of 55,000+ participants) |
+| CodeKaze '23 | Institute Rank 17 (AIR 5056) |
+| CodeChef | 3★, rating 1601 |
+| LeetCode | 350+ problems solved |
 
-```ts
-const shrey = {
-  role: "Digital Specialist Engineer @ Infosys",
-  base: "Bengaluru 🇮🇳",
-  certified: "Azure AI Apps & Agents Developer (AI-103)",
-  building: "PDF Q&A app using RAG 🧠",
-  learning: ["RAG evaluation", "agentic AI", "MCP"],
-  funFact: "plays guitar 🎸",
-};
-```
-
----
-
-## 🚀 side quests
-
-<table>
-<tr>
-<td width="50%" valign="top" align="center">
-
-### 🎵 PartyQueue
-vote songs up, majority skips,<br/>host stays in control
-
-`React` `Node` `Socket.io` `SQLite`
-
-[▶ live](https://party-queue-one.vercel.app/) &nbsp;·&nbsp; [📦 code](https://github.com/chaotic-10/PartyQueue)
-
-</td>
-<td width="50%" valign="top" align="center">
-
-### 📈 Stock Momentum Scanner
-500 NSE stocks ranked on a<br/>0–100 momentum score
-
-`Python` `Pandas` `React` `SQLite`
-
-[📦 code](https://github.com/chaotic-10?tab=repositories)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### 🧠 Knowledge Assistant &nbsp;*(cooking)*
-ask your PDFs questions, get grounded answers
-
-`Python` `Azure AI Foundry` `Azure AI Search` `RAG`
-
-</td>
-</tr>
-</table>
-
----
+## GitHub stats
 
 <div align="center">
 
-## 🧰 arsenal
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=chaotic-10&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaotic-10&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,angular,react,ts,js,nodejs,py,cpp,azure,docker,git,mongodb,sqlite&perline=7" alt="stack" />
+</div>
 
-<br/><br/>
+## Contact
 
-## 🐍 snake vs my commits
+<div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chaotic-10/chaotic-10/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chaotic-10/chaotic-10/output/github-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/chaotic-10/chaotic-10/output/github-snake.svg" />
-</picture>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyaskar102/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:shreysri10@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2c5364?style=flat-square&logo=netlify&logoColor=white)](https://liveportfolioo.netlify.app/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/chaotic_10/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=flat-square&logo=codechef&logoColor=white)](https://www.codechef.com/users/chaotic_10)
+[![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/shrey10)
 
-<br/>
-
-## 📊 stats
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=chaotic-10&show_icons=true&theme=synthwave&hide_border=true&count_private=true" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaotic-10&layout=compact&theme=synthwave&hide_border=true" alt="languages" />
-
-<img src="https://streak-stats.demolab.com?user=chaotic-10&theme=synthwave&hide_border=true" alt="streak" />
-
-<br/>
-
-## 🏆 competitive programming
-
-| 🔵 Kick Start 2021 (Round C) | 🟤 CodeChef | 🟠 LeetCode | 🟢 CodeKaze '23 |
-|:---:|:---:|:---:|:---:|
-| AIR **8487** | **3★** · 1601 | **350+** solved | Institute Rank **17** |
-
-<br/>
-
-## 📡 ping me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shreyaskar102/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shreysri10@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-F107A3?style=for-the-badge&logo=netlify&logoColor=white)](https://liveportfolioo.netlify.app/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/chaotic_10/)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/chaotic_10)
-[![GfG](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)](https://auth.geeksforgeeks.org/user/shrey10)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&animation=twinkling" alt="footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=90&section=footer" alt="footer" />
 
 </div>
